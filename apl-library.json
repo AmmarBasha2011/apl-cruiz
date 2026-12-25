@@ -1,0 +1,20 @@
+{
+  "name": "cruiz",
+  "package": "cruiz",
+  "version": "1.0.0",
+  "title": "مكتبة cruiz للغة APL",
+  "description": "مكتبة cruiz للغة APL. كلمات عربية للغة APL تلف حزمة cruiz.",
+  "entry": "cruiz_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cruiz"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cruiz"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cruiz"
+}

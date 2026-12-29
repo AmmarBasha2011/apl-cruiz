@@ -1,3 +1,5 @@
+Last updated: 2026-12-25
+
 # مكتبة cruiz للغة APL
 
 مكتبة cruiz للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cruiz`.
